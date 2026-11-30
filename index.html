@@ -85,8 +85,8 @@ nav ul a.on{background:#fff;color:#000}
 .card.plan p{color:var(--ink)}
 .plan em{color:var(--ink);font-weight:700;font-size:1.2rem;display:block;margin:.4rem 0}
 /* portfolio */
-.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
-.filters button{font:700 .95rem Inter;border:2px solid var(--ink);border-radius:10px;padding:.55rem 1.05rem;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.filters{display:flex;gap:.4rem;flex-wrap:nowrap;margin-bottom:1.5rem;align-items:center}
+.filters button{font:700 .85rem Inter;white-space:nowrap;border:2px solid var(--ink);border-radius:10px;padding:.5rem .78rem;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .filters button:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--ink)}
 .filters button[aria-pressed=true]{background:#000;color:#fff;box-shadow:0 3px 0 #000;transform:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
@@ -215,6 +215,9 @@ dialog.tall #dbody img{max-height:none}
 dialog.wide{width:min(96vw,1280px)}
 dialog.wide img{max-height:80vh}
 .linkcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-bottom:1rem}
+.linkcards.blogcards{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.linkcards.blogcards .linkcard span{font-size:1.05rem;line-height:1.35}
+.linkcards.blogcards .linkcard b{margin-top:auto;padding-top:.4rem}
 .linkcard{display:flex;flex-direction:column;gap:.35rem;background:#1f1549;color:#fff;text-decoration:none;border-radius:14px;position:relative;padding:1.3rem 1.4rem 1.3rem 2.3rem;box-shadow:0 1px 3px #0002;transition:transform .25s,box-shadow .25s}
 .linkcard.nc{background:#2DAD4F;color:#fff}
 .linkcard::before{content:"";position:absolute;left:1rem;top:1rem;bottom:1rem;width:5px;border-radius:3px;background:#fff}
@@ -229,6 +232,7 @@ dialog.wide img{max-height:80vh}
 #portfolio{background:#fff}
 #portfolio .item{border:1px solid var(--line)}
 .grid .colabel{grid-column:1/-1;font:800 1.7rem Inter;letter-spacing:.1em;text-transform:uppercase;color:#000;line-height:1.1;padding-bottom:.5rem;border-bottom:3px solid #000;margin-top:.6rem}
+@media(max-width:980px){.filters{flex-wrap:wrap}}
 @media(max-width:860px){
  .hero .wrap,.cols2,.brandwrap,.site,.proofs{grid-template-columns:1fr}.item.wide,.item.pair{grid-column:auto}.facts .wrap{grid-template-columns:1fr 1fr}
  #menu{display:block}nav ul{margin-right:0;display:none;position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;padding:1rem;gap:.8rem}nav ul.open{display:flex}
@@ -355,6 +359,7 @@ dialog.wide img{max-height:80vh}
     <button aria-pressed="false" data-f="Email Templates">Email Templates</button>
     <button aria-pressed="false" data-f="Print &amp; Collaterals">Print &amp; Collaterals</button>
     <button aria-pressed="false" data-f="Website">Website</button>
+    <button aria-pressed="false" data-f="Blog">Blog</button>
     <button aria-pressed="false" data-f="Branding">Branding</button>
     <button class="hl" aria-pressed="false" data-f="impact">Results &amp; Impact</button>
   </div>
@@ -398,6 +403,21 @@ dialog.wide img{max-height:80vh}
       <h4>Pages</h4>
       <div class="chips"><a href="https://www.itc.ph/" target="_blank" rel="noopener">Home</a><a href="https://www.itc.ph/services" target="_blank" rel="noopener">Services</a><a href="https://www.itc.ph/portfolio" target="_blank" rel="noopener">Design + Build</a><a href="https://www.itc.ph/projectlist" target="_blank" rel="noopener">Project List</a><a href="https://www.itc.ph/blog" target="_blank" rel="noopener">Blog</a><a href="https://www.itc.ph/itccorp-smart-iot-automation" target="_blank" rel="noopener">Smart IoT</a><a href="https://www.itc.ph/auxiliarysystemsintegration" target="_blank" rel="noopener">Aux S.I.</a><a href="https://www.itc.ph/testimonials" target="_blank" rel="noopener">Testimonials</a><a href="https://www.itc.ph/careers" target="_blank" rel="noopener">Careers</a></div>
     </div>
+  </div>
+  <div class="linkcards blogcards" id="blog" hidden>
+    <div class="seclabel">ITC CORP.</div>
+    <a class="linkcard" href="https://www.itc.ph/post/building-safe-and-resilient-home-in-the-philippines-guide-to-secure-construction" target="_blank" rel="noopener">
+      <span>Building a Safe and Resilient Home in the Philippines: Guide to Secure Construction</span>
+      <b>Read on www.itc.ph ↗</b>
+    </a>
+    <a class="linkcard" href="https://www.itc.ph/post/trends-in-modern-architecture-what-s-shaping-the-future" target="_blank" rel="noopener">
+      <span>Trends in Modern Architecture: What’s Shaping the Future</span>
+      <b>Read on www.itc.ph ↗</b>
+    </a>
+    <a class="linkcard" href="https://www.itc.ph/post/how-to-stay-on-budget-in-construction-projects" target="_blank" rel="noopener">
+      <span>How to Stay on Budget in Construction Projects</span>
+      <b>Read on www.itc.ph ↗</b>
+    </a>
   </div>
   <div class="subfilters" id="subs" hidden role="group" aria-label="Sub-sections"></div>
   <div class="linkcards" id="lcards" hidden></div>
@@ -560,7 +580,7 @@ grid.addEventListener('click',e=>{const a=e.target.closest('.item');if(a)openIte
 grid.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('item')){e.preventDefault();openItem(e.target)}});
 document.querySelectorAll('.proof img').forEach(i=>i.addEventListener('click',()=>{dbody.innerHTML=`<img src="${i.getAttribute('src')}" alt="${i.alt}">`;dlg.showModal()}));
 dlg.addEventListener('close',()=>{dbody.innerHTML='';carNav=null;dlg.classList.remove('wide','tall')});
-const impact=document.getElementById('impact'),brandEl=document.getElementById('brand'),webEl=document.getElementById('website'),subsEl=document.getElementById('subs'),emptyEl=document.getElementById('empty');
+const impact=document.getElementById('impact'),brandEl=document.getElementById('brand'),webEl=document.getElementById('website'),blogEl=document.getElementById('blog'),subsEl=document.getElementById('subs'),emptyEl=document.getElementById('empty');
 const SUBS={"Pubmats":["Static Posts","Carousel Posts"],"Videos":["Explainer Videos","Motion Graphics","Reels","Short-Form Videos","Long-Form Videos"],"Email Templates":["Promotional"],"Print & Collaterals":["Flyers","Tarpaulin"]};
 const LINKS={
  "Explainer Videos": "https://app.notion.com/p/VIDEO-EXPLAINER-427904b542bf8020af9bcfa85cc9ebb2?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
@@ -596,12 +616,12 @@ function orderGroups(){
   [...grid.children].forEach(e=>{const co=e.dataset.co||'';const rank=(co in r)?r[co]:(co==='NO CHOICE'?1:0);e.style.order=rank*10000+k++});
 }
 function applyFilter(){
-  const im=curF==='impact',br=curF==='Branding',wb=curF==='Website';grid.hidden=im||br||wb;impact.hidden=!im;brandEl.hidden=!br;webEl.hidden=!wb;let n=0;
+  const im=curF==='impact',br=curF==='Branding',wb=curF==='Website',bl=curF==='Blog';grid.hidden=im||br||wb||bl;impact.hidden=!im;brandEl.hidden=!br;webEl.hidden=!wb;blogEl.hidden=!bl;let n=0;
   grid.querySelectorAll('.item').forEach(it=>{const show=curF==='all'||(it.dataset.cat===curF&&(curS==='all'||it.dataset.sub===curS));it.hidden=!show;if(show)n++});
   orderGroups();
   const nl=renderLinks();
   grid.querySelectorAll('.colabel').forEach(l=>{const any=grid.querySelector(`.item[data-co="${l.dataset.co}"]:not([hidden])`);l.hidden=!any||(l.dataset.co==='ITC CORP.'&&!lc.hidden)});
-  emptyEl.hidden=im||br||wb||n>0||nl>0;
+  emptyEl.hidden=im||br||wb||bl||n>0||nl>0;
 }
 function buildSubs(){
   const list=SUBS[curF];subsEl.hidden=!list;subsEl.innerHTML='';if(!list)return;
