@@ -7,7 +7,7 @@
 <meta name="description" content="Maria Famella Angeles supports brands in strengthening their digital presence through strategic content creation, organized marketing efforts, and engaging communication that turns ideas into meaningful results.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@500;700;800&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@500;700;800&family=Montserrat:wght@400&family=Orbitron:wght@700&family=Oswald:wght@500&family=Poppins:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#11151b;--paper:#eef0f2;--violet:#1b1f26;--lilac:#b4bac4;--line:#d4d7db;--muted:#5d6572}
 *{box-sizing:border-box;margin:0}
@@ -49,6 +49,8 @@ nav ul a.on{background:#fff;color:#000}
 .grid{align-items:start}
 .item[data-cat="Print & Collaterals"] .thumb{aspect-ratio:3/4}
 .item[data-cat="Print & Collaterals"] .thumb img{object-position:top}
+.item[data-sub="Tarpaulin"] .thumb{aspect-ratio:auto!important}
+.item[data-sub="Tarpaulin"] .thumb img{position:static;height:auto;display:block}
 .photo{justify-self:center;width:min(100%,380px);line-height:0}
 .photo img{width:100%;height:auto;display:block;mix-blend-mode:multiply}
 .facts{background:var(--ink);color:#fff;margin-top:0}
@@ -145,6 +147,13 @@ html.js .rv.in{opacity:1;transform:none}
 .subfilters button:hover{color:#fff}
 .subfilters button[aria-pressed=true]{background:#fff;color:#000}
 .brandwrap{display:grid;grid-template-columns:1.25fr 1fr .8fr;gap:1.2rem;align-items:stretch}
+.brandwrap.nologo{grid-template-columns:1fr 1fr}
+.brandsec{font:700 1.7rem Orbitron,Inter,sans-serif;letter-spacing:.07em;color:#000;line-height:1.1;padding-bottom:.5rem;border-bottom:3px solid #000;margin:0 0 1.2rem}
+.brandsec.sp{margin-top:2.2rem}
+.fontrow{padding:.75rem 0;border-bottom:1px solid #2c3440}
+.fontrow:last-child{border:0;padding-bottom:0}
+.fontrow .flbl{display:block;font:700 .72rem Inter;letter-spacing:.08em;text-transform:uppercase;color:#aab1bd;margin-bottom:.25rem}
+.fontrow .fsample{display:block;font-size:1.55rem;line-height:1.2;color:#fff}
 .brandwrap .logo{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;place-items:center;padding:1.5rem}
 .brandwrap .logo .lbl{position:absolute;left:1.2rem;bottom:1rem;font:700 .72rem Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .brandwrap .logo img{width:100%;height:auto;display:block}
@@ -178,7 +187,11 @@ html.js .rv.in{opacity:1;transform:none}
 .item.vid .thumb::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;background:#000a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/60% no-repeat;pointer-events:none;box-shadow:0 2px 10px #0006}
 .item.vid .thumb img{object-fit:cover}
 .ins-h{font:800 1.3rem Inter;margin:2rem 0 .8rem}
-.proofs{display:grid;grid-template-columns:1fr 1.4fr;gap:1rem;margin-top:1.2rem;align-items:start}
+.ins-top{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:2rem 0 .4rem}
+.ins-pill{display:inline-flex;align-items:center;gap:.35rem;background:#fff;color:#11151b;font:700 .85rem Inter;padding:.4rem .95rem;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.ins-pill:hover{transform:translateY(-2px);box-shadow:0 6px 18px #0004}
+.proofs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem;align-items:start}
+.proofs.single{grid-template-columns:1fr;max-width:460px}
 .proof{margin:0;background:#fff;border-radius:14px;overflow:hidden;cursor:zoom-in;color:var(--ink)}
 .proof img{display:block;width:100%;height:auto}
 .proof figcaption{padding:.7rem 1rem;font:700 .85rem Inter}
@@ -203,11 +216,13 @@ dialog.wide{width:min(96vw,1280px)}
 dialog.wide img{max-height:80vh}
 .linkcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-bottom:1rem}
 .linkcard{display:flex;flex-direction:column;gap:.35rem;background:#1f1549;color:#fff;text-decoration:none;border-radius:14px;position:relative;padding:1.3rem 1.4rem 1.3rem 2.3rem;box-shadow:0 1px 3px #0002;transition:transform .25s,box-shadow .25s}
+.linkcard.nc{background:#2DAD4F;color:#fff}
 .linkcard::before{content:"";position:absolute;left:1rem;top:1rem;bottom:1rem;width:5px;border-radius:3px;background:#fff}
 .linkcard .brandlab{font:700 1.45rem Orbitron,Inter,sans-serif;font-style:normal;letter-spacing:.07em;color:#fff;line-height:1.1;margin-bottom:.25rem}
 .linkcard span{font:800 1.2rem Inter;color:#fff}.linkcard b{font:700 .85rem Inter;color:#fff;opacity:.85}
 .linkcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px #11151b33}
 .linkcards .seclabel{grid-column:1/-1;font:700 1.7rem Orbitron,Inter,sans-serif;letter-spacing:.07em;color:#000;line-height:1.1;padding-bottom:.5rem;border-bottom:3px solid #000}
+.linkcards .seclabel:not(:first-child){margin-top:1.2rem}
 #services .card:not(.plan){background:linear-gradient(135deg,var(--violet),#2b313b);color:#fff}
 #services .card:not(.plan) h3{color:#fff}
 #services .card:not(.plan) ul,#services .card:not(.plan) p{color:#eceef1}
@@ -251,7 +266,7 @@ dialog.wide img{max-height:80vh}
   <div><b>2 years</b><span>in marketing &amp; creative work</span></div>
   <div><b>Cum Laude</b><span>BSBA, Marketing and Advertising</span></div>
   <div><b>4 service areas</b><span>social, content, email and website</span></div>
-  <div><b>22 tools</b><span>for design, email, AI and analytics</span></div>
+  <div><b>24 tools</b><span>for design, email, AI and analytics</span></div>
 </div></div>
 
 <section id="about" class="alt"><div class="wrap cols2">
@@ -322,10 +337,10 @@ dialog.wide img{max-height:80vh}
 <section id="tools"><div class="wrap">
   <div class="head"><h2>Tools &amp; platforms</h2><p class="sub">What I use to plan, design, send and measure content.</p></div>
   <div class="cols">
-    <div class="card"><h3>Design &amp; video</h3><ul class="tool-list"><li>Canva</li><li>CapCut</li><li>Descript</li><li>Pippit</li></ul></div>
+    <div class="card"><h3>Design &amp; video</h3><ul class="tool-list"><li>Canva</li><li>Adobe Photoshop</li><li>CapCut</li><li>Descript</li><li>Pippit</li></ul></div>
     <div class="card"><h3>Email &amp; automation</h3><ul class="tool-list"><li>Brevo</li><li>Mailjet</li><li>Mailchimp</li><li>CloudHQ</li></ul></div>
     <div class="card"><h3>Social &amp; analytics</h3><ul class="tool-list"><li>Meta Business Suite</li><li>Google Business Profile</li><li>Metricool</li></ul></div>
-    <div class="card"><h3>Website &amp; projects</h3><ul class="tool-list"><li>Wix</li><li>ClickUp</li><li>Notion</li><li>Milkshake</li><li>Linktree</li></ul></div>
+    <div class="card"><h3>Website &amp; projects</h3><ul class="tool-list"><li>Wix</li><li>ClickUp</li><li>Notion</li><li>Milkshake</li><li>Linktree</li><li>GitHub</li></ul></div>
     <div class="card"><h3>VA tools</h3><ul class="tool-list"><li>Clockify</li><li>Calendly</li></ul></div>
     <div class="card"><h3>AI</h3><ul class="tool-list"><li>ChatGPT</li><li>Gemini</li><li>Claude</li><li>ElevenLabs</li></ul></div>
   </div>
@@ -343,16 +358,33 @@ dialog.wide img{max-height:80vh}
     <button aria-pressed="false" data-f="Branding">Branding</button>
     <button class="hl" aria-pressed="false" data-f="impact">Results &amp; Impact</button>
   </div>
-  <div class="brandwrap" id="brand" hidden>
-    <div class="logo"><img src="assets/images/itc-logo.png" alt="ITC CORP. alternative logo: Your Pro Design &amp; Construction Partner, www.itc.ph"><span class="lbl">Alternative Logo</span></div>
-    <div class="stack">
-      <div class="card"><h3>Color</h3>
-        <div class="swatch"><i style="background:#1e1446"></i><div><b>Russian Violet</b><span>#1e1446</span></div></div>
-        <div class="swatch"><i style="background:#11151b"></i><div><b>Very Dark Gray</b><span>#11151B</span></div></div>
-        <div class="swatch"><i style="background:#fff"></i><div><b>White</b><span>#ffffff</span></div></div></div>
-      <div class="card type"><h3>Typography</h3><div class="aa" aria-hidden="true">Aa</div><b>ORBITRON</b><p>Bold structure for clear, confident communication.</p></div>
+  <div id="brand" hidden>
+    <div class="brandsec">ITC CORP.</div>
+    <div class="brandwrap">
+      <div class="logo"><img src="assets/images/itc-logo.png" alt="ITC CORP. alternative logo: Your Pro Design &amp; Construction Partner, www.itc.ph"><span class="lbl">Alternative Logo</span></div>
+      <div class="stack">
+        <div class="card"><h3>Color</h3>
+          <div class="swatch"><i style="background:#1e1446"></i><div><b>Russian Violet</b><span>#1e1446</span></div></div>
+          <div class="swatch"><i style="background:#11151b"></i><div><b>Very Dark Gray</b><span>#11151B</span></div></div>
+          <div class="swatch"><i style="background:#fff"></i><div><b>White</b><span>#ffffff</span></div></div></div>
+        <div class="card type"><h3>Typography</h3><div class="aa" aria-hidden="true">Aa</div><b>ORBITRON</b><p>Bold structure for clear, confident communication.</p></div>
+      </div>
+      <div class="phone"><img src="assets/images/itc-logo.png" alt="ITC CORP. logo on a phone screen"></div>
     </div>
-    <div class="phone"><img src="assets/images/itc-logo.png" alt="ITC CORP. logo on a phone screen"></div>
+    <div class="brandsec sp">NO CHOICE</div>
+    <div class="brandwrap nologo">
+      <div class="card"><h3>Color</h3>
+        <div class="swatch"><i style="background:#2DAD4F"></i><div><b>Green</b><span>#2DAD4F · Primary</span></div></div>
+        <div class="swatch"><i style="background:#000000"></i><div><b>Black</b><span>#000000 · Secondary</span></div></div>
+        <div class="swatch"><i style="background:#FFFFFF"></i><div><b>White</b><span>#FFFFFF · Accent</span></div></div>
+        <div class="swatch"><i style="background:#1A1A1A"></i><div><b>Dark Gray</b><span>#1A1A1A · Accent</span></div></div>
+      </div>
+      <div class="card type"><h3>Typography</h3>
+        <div class="fontrow"><span class="flbl">Headlines</span><span class="fsample" style="font-family:Poppins,sans-serif;font-weight:600">Poppins SemiBold</span></div>
+        <div class="fontrow"><span class="flbl">Body Text</span><span class="fsample" style="font-family:Montserrat,sans-serif;font-weight:400">Montserrat Regular</span></div>
+        <div class="fontrow"><span class="flbl">Navigation / Condensed Text</span><span class="fsample" style="font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.03em">OSWALD MEDIUM</span></div>
+      </div>
+    </div>
   </div>
   <div class="site" id="website" hidden>
     <a class="frame" href="https://www.itc.ph/" target="_blank" rel="noopener" aria-label="Open www.itc.ph in a new tab">
@@ -379,16 +411,20 @@ dialog.wide img{max-height:80vh}
       <div><b>Intern to associate</b><span>Joined as a marketing intern in Dec 2023 and became Marketing &amp; Creative Associate in Aug 2024.</span></div>
       <div><b>Cum Laude</b><span>BS Business Administration, Marketing and Advertising, on a full scholarship.</span></div>
     </div>
-    <h4 class="ins-h">Meta Insights</h4>
-    <div class="stats ins">
-      <div><b>7,027</b><span>views on a single reel</span></div>
-      <div><b>540</b><span>follows in the last 28 days, up 10.4%</span></div>
-      <div><b>420</b><span>engaged followers, which is 3.7% of 11,268 lifetime followers (calculated)</span></div>
-      <div><b>381</b><span>returning viewers in the last 28 days</span></div>
+    <div class="ins-top">
+      <h4 class="ins-h" style="margin:0">ITC CORP.</h4>
+      <a class="ins-pill" href="https://www.instagram.com/reel/DgRY6jBBiY9/?utm_source=ig_web_copy_link&amp;gwpx=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener">Top Performing Content · Click to Watch ↗</a>
     </div>
-    <div class="proofs">
-      <figure class="proof"><img src="assets/images/results-reel.jpg" alt="Meta Insights: views over time for a reel, 7,027 views" loading="lazy"><figcaption>Reel views over time</figcaption></figure>
-      <figure class="proof"><img src="assets/images/results-audience.jpg" alt="Meta Insights: audience trends from Sep 28 to Oct 25, 2026" loading="lazy"><figcaption>Audience trends, Sep 28 to Oct 25, 2026</figcaption></figure>
+    <p class="sub" style="color:#d5d9df;margin:.35rem 0 1rem">100% organic Instagram Reel performance</p>
+    <div class="stats ins">
+      <div><b>81,561</b><span>total organic views</span></div>
+      <div><b>2,901</b><span>organic Reels interactions (1,801 likes, 705 saves, 338 shares, 1 comment)</span></div>
+      <div><b>2,700</b><span>organic accounts engaged</span></div>
+      <div><b>124</b><span>profile activity actions (organic)</span></div>
+      <div><b>124</b><span>new organic follows generated</span></div>
+    </div>
+    <div class="proofs single">
+      <figure class="proof"><img src="assets/images/results-itc-insights.png" alt="Instagram Insights: 2,901 organic Reels interactions, 2,700 accounts engaged, 124 profile activity, 124 follows" loading="lazy"><figcaption>Organic Instagram Reel insights</figcaption></figure>
     </div>
     <!-- Add real numbers here, e.g. <div><b>+40% reach</b><span>Instagram, Q1 2025</span></div> -->
     <a class="btn" style="background:#fff;color:#000;margin-top:1.5rem" href="#reviews">Read what ITC CORP.'s CMO says</a>
@@ -414,7 +450,7 @@ dialog.wide img{max-height:80vh}
       <a class="row" href="viber://chat?number=%2B639310501303">Viber (same as phone number)</a>
       <a class="row" href="https://wa.me/639310501303">WhatsApp (same as phone number)</a>
       <!-- Add Facebook and Instagram links here if you want them -->
-      <a class="row" href="https://www.linkedin.com/in/famella-angeles">LinkedIn: linkedin.com/in/famella-angeles</a>
+      <a class="row" href="https://www.linkedin.com/in/famella-angeles-677a4b261">LinkedIn: linkedin.com/in/famella-angeles-677a4b261</a>
     </div>
     <h3 style="margin:2rem 0 .8rem">Common questions</h3>
     <details><summary>What kind of businesses do you work with?</summary><p>Small businesses that want steady, organized social media without hiring a full team.</p></details>
@@ -461,14 +497,18 @@ const WORK=[
  {t:"",cat:"Pubmats",sub:"Carousel Posts",d:"",co:"ITC CORP.",file:"carousel2-1.jpg",slides:["carousel2-1.jpg","carousel2-2.jpg","carousel2-3.jpg","carousel2-4.jpg","carousel2-5.jpg","carousel2-6.jpg","carousel2-7.jpg"]},
  {t:"",cat:"Print & Collaterals",sub:"Flyers",d:"",co:"ITC CORP.",file:"print-design-build.jpg"},
  {t:"",cat:"Print & Collaterals",sub:"Flyers",d:"",co:"ITC CORP.",file:"print-partner.jpg"},
- {t:"",cat:"Print & Collaterals",sub:"Flyers",d:"",co:"ITC CORP.",file:"print-on-the-job.jpg"},
- {t:"",cat:"Print & Collaterals",sub:"Tarpaulin",d:"",co:"ITC CORP.",file:"print-tarpaulin-2.jpg",wide:1},
+ {t:"",cat:"Print & Collaterals",sub:"Tarpaulin",d:"",co:"ITC CORP.",file:"print-tarpaulin-1.jpg",wide:1},
  {t:"",cat:"Email Templates",sub:"Promotional",d:"",co:"ITC CORP.",file:"itc-email-1.jpg",tall:1},
  {t:"",cat:"Email Templates",sub:"Promotional",d:"",co:"ITC CORP.",file:"itc-email-2.jpg",tall:1},
  {t:"",cat:"Email Templates",sub:"Promotional",d:"",co:"ITC CORP.",file:"itc-email-3.jpg",tall:1},
  {t:"",cat:"Email Templates",sub:"Promotional",d:"",co:"NO CHOICE",file:"nochoice-email-1.jpg",tall:1},
+ {t:"",cat:"Email Templates",sub:"Promotional",d:"",co:"NO CHOICE",file:"nochoice-email-2.jpg",tall:1},
  {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-1.jpg"},
- {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-2.jpg"}
+ {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-blackfriday.jpg"},
+ {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-cybermonday-2.jpg"},
+ {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-cybermonday.jpg"},
+ {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-2.jpg"},
+ {t:"",cat:"Pubmats",sub:"Static Posts",d:"",co:"NO CHOICE",file:"nochoice-pubmat-3.jpg"}
 ];
 const grid=document.getElementById('grid'),dlg=document.getElementById('dlg'),dbody=document.getElementById('dbody');
 function media(w){
@@ -523,26 +563,42 @@ dlg.addEventListener('close',()=>{dbody.innerHTML='';carNav=null;dlg.classList.r
 const impact=document.getElementById('impact'),brandEl=document.getElementById('brand'),webEl=document.getElementById('website'),subsEl=document.getElementById('subs'),emptyEl=document.getElementById('empty');
 const SUBS={"Pubmats":["Static Posts","Carousel Posts"],"Videos":["Explainer Videos","Motion Graphics","Reels","Short-Form Videos","Long-Form Videos"],"Email Templates":["Promotional"],"Print & Collaterals":["Flyers","Tarpaulin"]};
 const LINKS={
- "Explainer Videos": "https://app.notion.com/p/EXPLAINER-VIDEOS-1ba904b542bf829f8b3881e13e2741f5?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
+ "Explainer Videos": "https://app.notion.com/p/VIDEO-EXPLAINER-427904b542bf8020af9bcfa85cc9ebb2?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
  "Motion Graphics": "https://app.notion.com/p/MOTION-GRAPHICS-a02904b542bf83beaeaf81e954f72af4?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
  "Reels": "https://app.notion.com/p/REELS-40b904b542bf8099946cd9fe5951ea85?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
  "Short-Form Videos": "https://app.notion.com/p/SHORT-FORM-VIDEOS-40b904b542bf80898fe8de65543bdcfe?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
- "Long-Form Videos": "https://app.notion.com/p/LONG-FORM-VIDEOS-40b904b542bf80babcfddf8276828af4?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
+ "Long-Form Videos": "https://app.notion.com/p/LONG-FORM-VIDEOS-427904b542bf80c38051dd33e08673f9?v=8b7904b542bf82a88e1b888d38e33fb3&source=copy_link",
 };
 const lc=document.getElementById('lcards');
+const NOCHOICE_LINKS={
+ "Reels": "https://app.notion.com/p/REELS-427904b542bf80afa151e7ab6e61efe1?v=427904b542bf802493a5000cd2685b41&source=copy_link"
+};
 function renderLinks(){
   const list=SUBS[curF];lc.innerHTML='';
   if(!list){lc.hidden=true;return 0}
-  const shown=(curS==='all'?list:[curS]).filter(n=>LINKS[n]);
-  if(!shown.length){lc.hidden=true;return 0}
-  lc.insertAdjacentHTML('beforeend','<div class="seclabel">ITC CORP.</div>');
-  shown.forEach(n=>{const a=document.createElement('a');a.className='linkcard';a.href=LINKS[n];a.target='_blank';a.rel='noopener';a.innerHTML=`<span>${n}</span><b>View on Notion ↗</b>`;lc.appendChild(a)});
-  lc.hidden=false;return shown.length;
+  const ncShown=(curS==='all'?list:[curS]).filter(n=>NOCHOICE_LINKS[n]);
+  const itcShown=(curS==='all'?list:[curS]).filter(n=>LINKS[n]);
+  if(!ncShown.length&&!itcShown.length){lc.hidden=true;return 0}
+  if(ncShown.length){
+    lc.insertAdjacentHTML('beforeend','<div class="seclabel">NO CHOICE</div>');
+    ncShown.forEach(n=>{const a=document.createElement('a');a.className='linkcard nc';a.href=NOCHOICE_LINKS[n];a.target='_blank';a.rel='noopener';a.innerHTML=`<span>${n}</span><b>View on Notion ↗</b>`;lc.appendChild(a)});
+  }
+  if(itcShown.length){
+    lc.insertAdjacentHTML('beforeend','<div class="seclabel">ITC CORP.</div>');
+    itcShown.forEach(n=>{const a=document.createElement('a');a.className='linkcard';a.href=LINKS[n];a.target='_blank';a.rel='noopener';a.innerHTML=`<span>${n}</span><b>View on Notion ↗</b>`;lc.appendChild(a)});
+  }
+  lc.hidden=false;return ncShown.length+itcShown.length;
 }
 let curF='all',curS='all';
+const RANK={'Pubmats':{'NO CHOICE':0,'ITC CORP.':1}};
+function orderGroups(){
+  const r=RANK[curF]||{};let k=0;
+  [...grid.children].forEach(e=>{const co=e.dataset.co||'';const rank=(co in r)?r[co]:(co==='NO CHOICE'?1:0);e.style.order=rank*10000+k++});
+}
 function applyFilter(){
   const im=curF==='impact',br=curF==='Branding',wb=curF==='Website';grid.hidden=im||br||wb;impact.hidden=!im;brandEl.hidden=!br;webEl.hidden=!wb;let n=0;
   grid.querySelectorAll('.item').forEach(it=>{const show=curF==='all'||(it.dataset.cat===curF&&(curS==='all'||it.dataset.sub===curS));it.hidden=!show;if(show)n++});
+  orderGroups();
   const nl=renderLinks();
   grid.querySelectorAll('.colabel').forEach(l=>{const any=grid.querySelector(`.item[data-co="${l.dataset.co}"]:not([hidden])`);l.hidden=!any||(l.dataset.co==='ITC CORP.'&&!lc.hidden)});
   emptyEl.hidden=im||br||wb||n>0||nl>0;
